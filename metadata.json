@@ -1,0 +1,6 @@
+{
+  "name": "PRONT — Public Relations Online & Content Management",
+  "description": "Aplikasi manajemen dan penjadwalan konten media sosial kehumasan berbasis alur kerja optimal, dari perencanaan hingga evaluasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
